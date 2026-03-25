@@ -1,0 +1,137 @@
+.merch {
+  position: relative;
+  flex: 0 0 auto;
+  margin: 100px 0 0 0;
+  width: 235px;
+  height: 306px;
+  border-radius: 45px;
+  background: linear-gradient(
+    89deg,
+    rgba(31, 31, 31, 1) 80%,
+    rgba(117, 111, 111, 3) 95%,
+    rgba(199, 199, 199, 3) 100%
+  );
+  overflow: hidden;
+  transition: width 0.8s ease;
+}
+
+.merch img {
+  position: absolute;
+  z-index: 3;
+  width: 235px;
+  height: 306px;
+  border-radius: 45px;
+  object-fit: cover;
+}
+
+.merch p {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 250px;
+  transform: translateY(-90%);
+  transition: 1s ease;
+  color: white;
+  width: 180px;
+  opacity: 0;
+}
+
+.merch:hover {
+  width: 432px;
+}
+
+.merch:hover p {
+  opacity: 1;
+}
+
+.days {
+  position: relative;
+  flex: 0 0 auto;
+  margin: 100px 0 0 0;
+  width: 235px;
+  height: 306px;
+  border-radius: 45px;
+  background: #a39696;
+  background: linear-gradient(
+    89deg,
+    rgba(163, 150, 150, 1) 43%,
+    rgba(196, 179, 27, 0.73) 76%,
+    rgba(41, 182, 31, 0.75) 91%
+  );
+  overflow: hidden;
+  transition: width 0.8s ease;
+}
+
+.days img {
+  position: absolute;
+  z-index: 3;
+  width: 235px;
+  height: 306px;
+  border-radius: 45px;
+  object-fit: cover;
+}
+
+.days p {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 250px;
+  transform: translateY(-90%);
+  transition: 1s ease;
+  color: white;
+  width: 180px;
+  opacity: 0;
+}
+
+.days:hover {
+  width: 432px;
+}
+
+.days:hover p {
+  opacity: 1;
+}
+.anti {
+  position: relative;
+  flex: 0 0 auto;
+  margin: 100px 0 0 0;
+  width: 235px;
+  height: 306px;
+  border-radius: 45px;
+  background: #a39696;
+  background: linear-gradient(
+    89deg,
+    rgba(163, 150, 150, 1) 77%,
+    rgba(214, 24, 24, 0.326) 100%
+  );
+  overflow: hidden;
+  transition: width 0.8s ease;
+}
+
+.anti img {
+  position: absolute;
+  z-index: 3;
+  width: 235px;
+  height: 306px;
+  border-radius: 45px;
+  object-fit: cover;
+}
+
+.anti p {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 250px;
+  transform: translateY(-90%);
+  transition: 1s ease;
+  color: white;
+  width: 180px;
+  opacity: 0;
+}
+
+.anti:hover {
+  width: 432px;
+}
+
+.anti:hover p {
+  opacity: 1;
+}

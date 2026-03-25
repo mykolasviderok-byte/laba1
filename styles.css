@@ -1,0 +1,439 @@
+body {
+  margin: 0px;
+  padding: 0px;
+  background: #1f1f1f;
+  background: linear-gradient(
+    180deg,
+    rgba(31, 31, 31, 1) 70%,
+    rgba(130, 0, 0, 4) 100%
+  );
+}
+header {
+  border: 1px solid #121212;
+  background-color: #121212;
+  height: 101px;
+  width: 90%;
+  padding: 0px;
+  margin: 0px;
+  border-radius: 0px 100px 100px 0px;
+  display: flex;
+  flex-wrap: wrap;
+}
+.men {
+  display: flex;
+  flex-wrap: wrap;
+}
+header p {
+  color: white;
+  font-family: "Jaini Purva", serif;
+  font-size: 16px;
+  padding: 3px;
+  cursor: default;
+}
+
+header a {
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  transform: translateY(0px);
+  transition: 1s ease;
+}
+header a:hover {
+  display: inline-block;
+  transform: translateY(-5px);
+}
+.icon {
+  height: 59px;
+  width: 190px;
+  padding: 15px;
+}
+.youtube {
+  height: 30px;
+  width: 30px;
+  padding: 15px;
+  transform: translateX(480px) translateY(0px);
+  transition: 1s ease;
+}
+.youtube:hover {
+  transform: translateX(480px) translateY(-10px);
+}
+.icon2 {
+  height: 85px;
+  width: 85px;
+  padding: 10px;
+  transform: translate(500px);
+}
+.main-image {
+  height: 500px;
+  width: 1000px;
+  border-radius: 50px;
+  margin: 103px auto 0;
+  display: block;
+}
+.ell {
+  font-family: "Jaini Purva", serif;
+  font-size: 20px;
+  margin: 100px 0px 0px 50px;
+  color: white;
+}
+.box {
+  min-height: 906px;
+  max-height: 1000px;
+  width: 1002px;
+  border-radius: 50px;
+  background: #000000;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.5) 71%,
+    rgba(255, 0, 0, 1) 95%
+  );
+  margin: 0px auto 0;
+  display: block;
+  transform: translateY(50px);
+
+  overflow: hidden;
+}
+.song {
+  font-family: "Jaini Purva", serif;
+  font-size: 20px;
+  color: white;
+  padding: 20px;
+  text-align: left;
+  transform: translateY(-40px);
+}
+.bor {
+  max-height: 30px;
+  width: 400px;
+  border-radius: 30px;
+  background: #000;
+  transform: translateY(25px) translateX(30px);
+  overflow: hidden;
+  padding: 10px;
+  margin: 15px;
+  transition:
+    max-height 0.8s ease,
+    width 0.8s ease;
+
+  img.main {
+    width: 204px;
+    height: 207px;
+    display: block;
+    margin-top: 10px;
+    border-radius: 25px;
+    opacity: 0;
+    transform: translateY(-10px);
+
+    transition:
+      opacity 0.8s ease,
+      transform 0.8s ease;
+  }
+}
+
+.bor:hover {
+  max-height: 300px;
+  border-radius: 30px;
+  width: 550px;
+
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.87) 71%,
+    rgba(255, 0, 0, 1) 95%
+  );
+
+  img.main {
+    opacity: 1;
+    transform: translateY(-50px);
+  }
+}
+.bor audio {
+  transform: translateY(-100px) translateX(200px);
+}
+.seek-bar {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 225px;
+  height: 3px;
+  background-color: white;
+  border-radius: 20px;
+  transform: translateY(-325px) translateX(230px);
+}
+.seek-bar::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 12px;
+  width: 9px;
+  border-radius: 50%;
+  background-color: #df0810;
+}
+.seek-bar::-moz-range-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 12px;
+  width: 9px;
+  border-radius: 50%;
+  background-color: #df0810;
+}
+.zero {
+  transform: translateY(-325px) translateX(240px);
+  color: white;
+  display: inline-block;
+}
+.enddddd {
+  transform: translateY(-325px) translateX(250px);
+  color: white;
+  display: inline-block;
+}
+.tyu {
+  width: 153px;
+  height: 27px;
+  border-radius: 25px;
+  background-color: #202020;
+  transform: translateY(-300px) translateX(400px);
+}
+.vol {
+  transform: translateY(5px) translateX(11px);
+  color: white;
+  -webkit-appearance: none;
+  appearance: none;
+  height: 11px;
+  width: 126px;
+  border-radius: 25px;
+  background-color: #000000;
+}
+.vol::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 18px;
+  width: 26px;
+  border-radius: 50%;
+  background-color: #900000;
+}
+.play {
+  transform: translateY(-180px) translateX(250px);
+}
+.play-img {
+  width: 100px;
+  height: 100px;
+  cursor: pointer;
+}
+.box2 {
+  width: 571px;
+  height: 396px;
+  background: #f4e56c;
+  background: linear-gradient(
+    88deg,
+    rgba(244, 229, 108, 1) 70%,
+    rgba(0, 0, 0, 0.2) 100%
+  );
+  border-radius: 50px;
+  margin: 50px 0px 0px 50px;
+  transform: translateY(0px);
+  transition: 1s ease;
+}
+.box2:hover {
+  transform: translateY(-30px);
+}
+.box2 img {
+  width: 238px;
+  height: 241px;
+  transform: translateY(80px);
+}
+.box2 a {
+  text-decoration: none;
+  color: black;
+  font-weight: 600;
+}
+.box3 {
+  width: 100%;
+  height: 507px;
+  gap: 100px;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.87) 71%,
+    rgba(255, 0, 0, 1) 95%
+  );
+  display: flex;
+  overflow-x: scroll;
+  scroll-snap-type: start;
+}
+.darkStage {
+  position: relative;
+  flex: 0 0 auto;
+  margin: 100px 0px 0px 0px;
+  width: 235px;
+  height: 306px;
+  border-radius: 45px;
+  background: #df0810;
+  background: linear-gradient(
+    90deg,
+    rgba(223, 8, 16, 0.5) 59%,
+    rgba(121, 12, 59, 0.5) 79%,
+    rgba(19, 16, 101, 0.5) 100%
+  );
+  overflow: hidden;
+  transition: width 0.8s ease;
+  p {
+    position: absolute;
+    z-index: 2;
+    transform: translateX(120px) translateY(-250px);
+    transition: 1s ease;
+    color: white;
+    width: 180px;
+    white-space: normal;
+    line-height: 1.3;
+  }
+  p a {
+    text-decoration: none;
+    color: white;
+  }
+}
+.darkStage img {
+  position: relative;
+  z-index: 3;
+  width: 235px;
+  height: 306px;
+  border-radius: 45px;
+}
+
+.darkStage:hover {
+  width: 432px;
+
+  p {
+    opacity: 1;
+    transform: translateX(250px) translateY(-250px);
+  }
+}
+
+.box4 {
+  width: 100%;
+  height: 689px;
+  background: #000000;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 1) 50%,
+    rgba(0, 0, 0, 0.09) 100%
+  );
+}
+.rr {
+  height: 583px;
+  width: 438px;
+  margin-left: 60px;
+  margin-top: 60px;
+  border-radius: 5px;
+  transform: translateX(0px);
+  transition: 1s ease;
+}
+.rr:hover {
+  transform: translateY(-30px);
+}
+.elr {
+  transform: translateY(-440px);
+  margin: 0px 0px 0px 750px;
+  color: white;
+  font-size: 32px;
+}
+.elq {
+  font-family: "Jaini Purva", serif;
+  font-size: 20px;
+  margin: 0px 0px 60px 200px;
+}
+.elq a {
+  text-decoration: none;
+  color: white;
+}
+.vave {
+  width: 100%;
+  height: 800px;
+}
+.line {
+  margin: 100px 0px 0px 50px;
+  height: 2px;
+  width: 1100px;
+  background-color: white;
+  border-radius: 15px;
+}
+
+.icon {
+  animation: fade-dowm 1s;
+}
+.icon5 {
+  width: 180px;
+  height: 180px;
+  padding: 0px;
+  margin: 20px 0px 0px 50px;
+}
+.line2 {
+  margin: 30px 0px 0px 50px;
+  height: 2px;
+  width: 600px;
+  background-color: white;
+  border-radius: 15px;
+}
+.POPULAR {
+  position: absolute;
+  color: white;
+  font-family: "Jaini Purva", serif;
+  font-size: 70px;
+  height: 50px;
+  width: 20px;
+  transform: translateX(700px) translateY(-200px);
+}
+.icon3 {
+  height: 185px;
+  width: 185px;
+  padding: 10px;
+  transform: translateX(-50px);
+}
+.youtube2 {
+  transform: translateX(230px) translateY(-80px);
+  width: 50px;
+  height: 50px;
+}
+.p1 {
+  font-family: "Jaini Purva", serif;
+  position: absolute;
+  font-size: 28px;
+  transform: translateY(30px) translateX(20px);
+}
+.p2 {
+  position: absolute;
+  font-size: 28px;
+  transform: translateY(60px) translateX(20px);
+  font-family: "Jaini Purva", serif;
+}
+.box3::-webkit-scrollbar {
+  height: 12px;
+  background-color: #2c2c2c;
+}
+.box3::-webkit-scrollbar-thumb {
+  border-radius: 25px;
+  background-color: rgb(234, 0, 0);
+}
+.box3::-webkit-scrollbar-thumb:hover {
+  background-color: #900000;
+}
+.hidden {
+  opacity: 0;
+  transition: all 2s ease;
+  transform: translateY(-50px);
+}
+.show {
+  opacity: 1;
+  transform: translateY(0px);
+}
+.hidden2 {
+  opacity: 0;
+  transition: all 2s ease;
+  transform: translateX(-10%);
+}
+.show2 {
+  opacity: 1;
+  transform: translateX(0px);
+}
+.hidden3 {
+  opacity: 0;
+  transition: all 2s ease;
+}
+.show3 {
+  opacity: 1;
+}
